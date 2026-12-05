@@ -14,8 +14,8 @@ export MAIN_BIN=nvim
 
 # Deploy dependencies
 quick-sharun \
-  /usr/bin/nvim    \
-  /usr/bin/nvim-qt
+  /usr/bin/nvim
+
 
 # Additional changes can be done in between here
 
